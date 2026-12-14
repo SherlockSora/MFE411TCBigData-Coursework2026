@@ -1,0 +1,129 @@
+{
+  "target": "Y",
+  "approved_source_sha256": "55819e9b269b397094bc7d62c8e8717ca9ea96d7801b2ecf129eb70878aa9223",
+  "x_fields": [
+    {
+      "x_id": "X01",
+      "source_field": "TFT grinding pressure",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X02",
+      "source_field": "TFT grinding speed",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X03",
+      "source_field": "TFT grinding times",
+      "decision": "DROP"
+    },
+    {
+      "x_id": "X04",
+      "source_field": "TFT grinding length compensation value",
+      "decision": "DROP"
+    },
+    {
+      "x_id": "X05",
+      "source_field": "CF2 grinding pressure",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X06",
+      "source_field": "CF2 Grinding speed",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X07",
+      "source_field": "CF2 grinding press-in volume",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X08",
+      "source_field": "CF2 grinding length compensation value",
+      "decision": "DROP"
+    },
+    {
+      "x_id": "X09",
+      "source_field": "Wind blade 3 pressure",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X10",
+      "source_field": "Wind blade 4 pressure",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X11",
+      "source_field": "Downwind knife 1 pressure",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X12",
+      "source_field": "Downwind knife 4 pressure",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X13",
+      "source_field": "Inlet wind blade pressure",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X14",
+      "source_field": "Inlet downwind knife pressure",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X15",
+      "source_field": "Times of using TFT-A grinding disk",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X16",
+      "source_field": "Times of using TFT-B grinding disk",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X17",
+      "source_field": "Use times of CF2-A grinding disc",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X18",
+      "source_field": "Use times of CF2-B grinding disc",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X19",
+      "source_field": "Vacuum the arm after grinding",
+      "decision": "DROP"
+    },
+    {
+      "x_id": "X20",
+      "source_field": "Upper water knife 2 Pressure",
+      "decision": "KEEP"
+    },
+    {
+      "x_id": "X21",
+      "source_field": "Down water knife 2 Pressure",
+      "decision": "DROP"
+    },
+    {
+      "x_id": "X22",
+      "source_field": "Up Feeding knife pressure",
+      "decision": "DROP"
+    },
+    {
+      "x_id": "X23",
+      "source_field": "Down Feeding knife pressure",
+      "decision": "KEEP"
+    }
+  ],
+  "merge": {
+    "source_ids": [
+      "X02",
+      "X06"
+    ],
+    "output_field": "Grinding speed",
+    "method": "Verify equal finite values row by row and copy the X02 value."
+  }
+}
