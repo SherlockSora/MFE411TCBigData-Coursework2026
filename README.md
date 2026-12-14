@@ -4,7 +4,7 @@
 
 Which measurements help estimate the pressure at downwind knife 1 (F08) when all signals come from the same record? F09 has the strongest individual correlation with F08. In the selected random forest, shuffling F10 produces the largest increase in validation error. Correlated pressure channels can carry overlapping information, so the two comparisons answer different questions.
 
-[Report evidence by figure and table](REPORT_MAP.md) · [中文复现说明](README_zh.md) · [Analysis runner](run_project.py) · [Package versions](requirements.txt)
+[Report evidence by figure and table](REPORT_MAP.md)  · [Analysis runner](run_project.py) · [Package versions](requirements.txt)
 
 ## 1. Prepare the environment
 
